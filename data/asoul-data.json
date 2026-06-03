@@ -1,0 +1,893 @@
+{
+  "updatedAt": "2026-06-03",
+  "overview": {
+    "name": "A-SOUL",
+    "chineseName": "灵境少女",
+    "type": "虚拟偶像女团企划",
+    "debutYear": 2020,
+    "summary": "A-SOUL 是乐华娱乐旗下虚拟偶像女团企划，最初以嘉然、贝拉、乃琳、向晚、珈乐五位成员形象登场。企划以实时 3D 表演、直播互动、音乐舞台、线下演出与粉丝共创为核心。",
+    "stats": [
+      {
+        "label": "公开资料覆盖",
+        "value": "2020-2025"
+      },
+      {
+        "label": "经典成员",
+        "value": "5"
+      },
+      {
+        "label": "现役公开活动成员",
+        "value": "3"
+      },
+      {
+        "label": "重点事件卡",
+        "value": "8"
+      }
+    ]
+  },
+  "members": [
+    {
+      "id": "diana",
+      "name": "嘉然",
+      "englishName": "Diana",
+      "role": "高亲和力入口、现役成员",
+      "status": "现役公开活动成员",
+      "color": "pink",
+      "summary": "嘉然以甜感、宅舞、互动和高记忆度标签成为许多观众认识 A-SOUL 的入口，后续进入个人专场阶段。",
+      "milestones": [
+        {
+          "date": "2020-12-12",
+          "title": "个人首播",
+          "detail": "五人中最早完成个人首播，迅速形成亲和力入口。"
+        },
+        {
+          "date": "2021",
+          "title": "社区破圈",
+          "detail": "通过单播、舞台、切片和粉丝文化获得高辨识度。"
+        },
+        {
+          "date": "2022-12-10",
+          "title": "央视网小C采访",
+          "detail": "围绕虚拟偶像心路历程接受央视网虚拟主播采访。"
+        },
+        {
+          "date": "2025-08-24",
+          "title": "个人专场",
+          "detail": "在上海举办《HAPPY WORLD》个人专场线下演唱会。"
+        }
+      ],
+      "avatar": "assets/member-diana-avatar.jpg"
+    },
+    {
+      "id": "bella",
+      "name": "贝拉",
+      "englishName": "Bella",
+      "role": "队长、舞蹈担当、现役舞台核心",
+      "status": "现役公开活动成员",
+      "color": "crimson",
+      "summary": "贝拉以队长感、舞蹈能力和稳定舞台完成度成为 A-SOUL 长期演出叙事中的核心成员。",
+      "milestones": [
+        {
+          "date": "2020-12-24",
+          "title": "个人首播",
+          "detail": "以队长和舞蹈担当的身份进入观众视野。"
+        },
+        {
+          "date": "2021",
+          "title": "舞台担当成型",
+          "detail": "在漫展、BML VR、Bilibili World、乐华家族演唱会和生日会中强化舞台掌控力。"
+        },
+        {
+          "date": "2024",
+          "title": "三人时期支点",
+          "detail": "运营变更后继续与嘉然、乃琳活动，参与四周年、新年演唱会和线下巡演。"
+        },
+        {
+          "date": "2025-09-14",
+          "title": "个人专场",
+          "detail": "在广州举办《时墟交错舞台》个人专场线下演唱会。"
+        }
+      ],
+      "avatar": "assets/member-bella-avatar.jpg"
+    },
+    {
+      "id": "eileen",
+      "name": "乃琳",
+      "englishName": "Eileen",
+      "role": "成熟系成员、主持与控场中枢",
+      "status": "现役公开活动成员",
+      "color": "blue",
+      "summary": "乃琳以成熟、知性、会控场的直播气质连接团播节奏与观众情绪，三人时期的个人叙事进一步增强。",
+      "milestones": [
+        {
+          "date": "2021-01-09",
+          "title": "个人首播",
+          "detail": "补齐经典五人单播体系，成熟主持感成为鲜明标签。"
+        },
+        {
+          "date": "2021-2022",
+          "title": "团播中枢",
+          "detail": "在团曲、夜谈、双播、VR 歌会和周年中承担互动与节奏连接。"
+        },
+        {
+          "date": "2024",
+          "title": "三人时期活动",
+          "detail": "运营变更后继续与嘉然、贝拉活动，参与四周年和多地线下内容。"
+        },
+        {
+          "date": "2025-11-02",
+          "title": "个人专场",
+          "detail": "在杭州举办《幻响浮城》个人专场线下演唱会。"
+        }
+      ],
+      "avatar": "assets/member-eileen-avatar.jpg"
+    },
+    {
+      "id": "ava",
+      "name": "向晚",
+      "englishName": "Ava",
+      "role": "活力型成员、直播节奏点",
+      "status": "2024年4月19日起无限期停止活动",
+      "color": "rose",
+      "summary": "向晚以轻快、活泼、反应快的直播气质被观众记住，是早期团播和四人时期的重要气氛担当。",
+      "milestones": [
+        {
+          "date": "2020-12-16",
+          "title": "个人首播",
+          "detail": "完成个人首播，游戏、杂谈和即时反应成为早期记忆点。"
+        },
+        {
+          "date": "2021",
+          "title": "舞台与团播增长",
+          "detail": "随团参与《超级敏感》、BML VR、Bilibili World、乐华家族演唱会与一周年等节点。"
+        },
+        {
+          "date": "2022-2023",
+          "title": "四人时期活动",
+          "detail": "珈乐休眠后继续参与团播、VR 歌会、周年直播和城市巡演等公开活动。"
+        },
+        {
+          "date": "2024-04-19",
+          "title": "停止活动",
+          "detail": "运营资产变更后，公开资料记录其未与新运营主体重新签约，角色进入无限期停止活动状态。"
+        }
+      ],
+      "avatar": "assets/member-ava-avatar.jpg"
+    },
+    {
+      "id": "carol",
+      "name": "珈乐",
+      "englishName": "Carol",
+      "role": "Vocal 担当、早期音乐记忆",
+      "status": "2022年5月起进入直播休眠",
+      "color": "violet",
+      "summary": "珈乐以 Vocal 担当、冷感与温柔并存的气质构成早期 A-SOUL 的音乐记忆。其休眠事件是企划史的重要转折。",
+      "milestones": [
+        {
+          "date": "2020-12-27",
+          "title": "个人首播",
+          "detail": "以 Vocal 担当身份建立音乐侧辨识度。"
+        },
+        {
+          "date": "2021",
+          "title": "早期音乐表达",
+          "detail": "随团参与团曲、翻唱、线下漫展、BML/BW、乐华家族演唱会和一周年。"
+        },
+        {
+          "date": "2022-05-10",
+          "title": "直播休眠公告",
+          "detail": "官方宣布其从该周起终止日常直播和大部分偶像活动，进入直播休眠。"
+        },
+        {
+          "date": "2022-05-11",
+          "title": "最后一次公开直播记录",
+          "detail": "公开资料记录中，此后 A-SOUL 团体活动转入四人时期。"
+        }
+      ],
+      "avatar": "assets/member-carol-avatar.jpg"
+    }
+  ],
+  "zhijiangMembers": [
+    {
+      "id": "fiona",
+      "name": "心宜",
+      "englishName": "Fiona",
+      "accountName": "心宜不是心仪",
+      "role": "枝江娱乐二期新人、舞蹈与元气互动型虚拟艺人",
+      "status": "枝江娱乐旗下艺人",
+      "color": "fiona",
+      "bilibiliMid": "3537115310721181",
+      "bilibiliUrl": "https://space.bilibili.com/3537115310721181",
+      "avatar": "assets/zhijiang-fiona-avatar.jpg",
+      "sign": "到我出场了吗！所有目光看向我！",
+      "summary": "心宜 Fiona 以开朗、元气和舞蹈表现力形成公开活动辨识度，是枝江娱乐“闪耀舞台”计划的二期新人之一。",
+      "milestones": [
+        {
+          "date": "2023-10-15",
+          "title": "双人出道首播",
+          "detail": "与思诺共同完成出道首播，作为枝江娱乐二期新人亮相。"
+        },
+        {
+          "date": "2023-11-12",
+          "title": "生日会节点",
+          "detail": "生日会相关公开活动后，舞蹈、杂谈和互动内容逐步形成个人记忆点。"
+        },
+        {
+          "date": "2024-01-27",
+          "title": "百日回舞台",
+          "detail": "百日回阶段展示多种舞蹈内容，强化舞蹈、律动和表情管理标签。"
+        },
+        {
+          "date": "2024-2025",
+          "title": "持续活动",
+          "detail": "以杂谈、舞蹈、双播和主题小剧场延展内容形态，并持续通过 B站主页沉淀投稿与直播相关内容。"
+        }
+      ]
+    },
+    {
+      "id": "gladys",
+      "name": "思诺",
+      "englishName": "Gladys",
+      "accountName": "思诺snow",
+      "role": "枝江娱乐二期新人、声乐与歌回表达型虚拟艺人",
+      "status": "枝江娱乐旗下艺人",
+      "color": "gladys",
+      "bilibiliMid": "3537115310721781",
+      "bilibiliUrl": "https://space.bilibili.com/3537115310721781",
+      "avatar": "assets/zhijiang-snow-avatar.jpg",
+      "sign": "一首歌征服不了你，那就两首。",
+      "summary": "思诺 Gladys 以声乐表达、翻唱投稿和歌回内容形成辨识度，是枝江娱乐“闪耀舞台”计划的二期新人之一。",
+      "milestones": [
+        {
+          "date": "2023-10-11",
+          "title": "《光年之外》翻唱",
+          "detail": "出道首播前发布翻唱投稿，为公开亮相建立声乐标签。"
+        },
+        {
+          "date": "2023-10-15",
+          "title": "双人出道首播",
+          "detail": "与心宜共同完成出道首播，公开报道重点提到其演唱能力和跨音域表现。"
+        },
+        {
+          "date": "2023-10-19",
+          "title": "单人首播",
+          "detail": "围绕自我介绍、观众问答和声乐话题展开，形成“歌回+杂谈”的内容结构。"
+        },
+        {
+          "date": "2023-12-10",
+          "title": "三周年舞台节目",
+          "detail": "在 A-SOUL 三周年相关演出中表演节目《人间地狱》，将二期新人内容连接到更大的枝江娱乐舞台节点。"
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2020,
+      "date": "2020-11-23",
+      "title": "出道预热视频发布",
+      "detail": "乐华娱乐发布 A-SOUL 出道预热视频，企划进入公众视野。"
+    },
+    {
+      "year": 2020,
+      "date": "2020-12-02",
+      "title": "《Quiet》发布",
+      "detail": "首支团曲及 MV 发布，确立音乐与视觉基调。"
+    },
+    {
+      "year": 2020,
+      "date": "2020-12-11",
+      "title": "首次团体线上直播",
+      "detail": "A-SOUL 以团播形式建立实时互动体验。"
+    },
+    {
+      "year": 2021,
+      "date": "2021-04-30",
+      "title": "《超级敏感》发布",
+      "detail": "早期代表性团曲发布，推动舞台传播。"
+    },
+    {
+      "year": 2021,
+      "date": "2021-07",
+      "title": "BML VR 与 Bilibili World",
+      "detail": "通过大型平台活动展示虚拟舞台演出能力。"
+    },
+    {
+      "year": 2021,
+      "date": "2021-12-11",
+      "title": "一周年《传说的世界》",
+      "detail": "周年直播和新团曲强化企划仪式感。"
+    },
+    {
+      "year": 2022,
+      "date": "2022-05-10",
+      "title": "珈乐直播休眠公告",
+      "detail": "官方宣布珈乐终止日常直播和大部分偶像活动，进入直播休眠。"
+    },
+    {
+      "year": 2022,
+      "date": "2022-11-06",
+      "title": "《奇妙宇宙》VR 演唱会",
+      "detail": "PICO 平台 VR 演唱会延续虚拟演出技术路线。"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-10",
+      "title": "嘉然接受央视网小C采访",
+      "detail": "虚拟偶像议题进入更主流的公共对话。"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-11",
+      "title": "二周年直播",
+      "detail": "四人时期内容达到阶段性高点。"
+    },
+    {
+      "year": 2023,
+      "date": "2023-09-29",
+      "title": "中文团名公开",
+      "detail": "A-SOUL 中文团名“灵境少女”正式公开。"
+    },
+    {
+      "year": 2023,
+      "date": "2023-12-29",
+      "title": "城市巡演首站",
+      "detail": "《才八点派对·广州场》开启线下巡演方向。"
+    },
+    {
+      "year": 2024,
+      "date": "2024-04-19",
+      "title": "乐华收购相关虚拟艺人资产",
+      "detail": "乐华娱乐以人民币3000万元收购含 A-SOUL 在内的虚拟艺人相关资产。"
+    },
+    {
+      "year": 2024,
+      "date": "2024-04-19",
+      "title": "向晚无限期停止活动",
+      "detail": "公开资料记录向晚未与新运营主体重新签约，角色停止活动。"
+    },
+    {
+      "year": 2024,
+      "date": "2024-12-21",
+      "title": "四周年《冬日奇迹》",
+      "detail": "四周年直播和 EP 承接三人现役时期舞台叙事。"
+    },
+    {
+      "year": 2025,
+      "date": "2025-01-22",
+      "title": "央视网络春晚",
+      "detail": "A-SOUL 参与《寄明月》虚拟人歌舞秀。"
+    },
+    {
+      "year": 2025,
+      "date": "2025-05-24",
+      "title": "《魔法时间·夏日》四地线下",
+      "detail": "北京、上海、广州、成都四地线下演唱会开启全年演出节奏。"
+    },
+    {
+      "year": 2025,
+      "date": "2025-08-24",
+      "title": "嘉然《HAPPY WORLD》",
+      "detail": "嘉然个人专场线下演唱会在上海举行。"
+    },
+    {
+      "year": 2025,
+      "date": "2025-09-14",
+      "title": "贝拉《时墟交错舞台》",
+      "detail": "贝拉个人专场线下演唱会在广州举行。"
+    },
+    {
+      "year": 2025,
+      "date": "2025-11-02",
+      "title": "乃琳《幻响浮城》",
+      "detail": "乃琳个人专场线下演唱会在杭州举行。"
+    },
+    {
+      "year": 2025,
+      "date": "2025-12-20",
+      "title": "五周年《锚定黎明》",
+      "detail": "五周年纪念直播总结五年历程并推进三人现役舞台叙事。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "debut",
+      "year": 2020,
+      "title": "企划公开与首播体系成型",
+      "summary": "先以预热视频和《Quiet》建立团体印象，再通过团播和五位成员个人首播形成长期直播结构。",
+      "keywords": [
+        "出道",
+        "首播",
+        "Quiet",
+        "团播"
+      ]
+    },
+    {
+      "id": "breakout",
+      "year": 2021,
+      "title": "作品、线下舞台与破圈增长",
+      "summary": "《超级敏感》、BML VR、Bilibili World、KFC 联动和一周年推动企划从直播间进入更大传播场景。",
+      "keywords": [
+        "超级敏感",
+        "BML",
+        "BW",
+        "一周年"
+      ]
+    },
+    {
+      "id": "carol-dormancy",
+      "year": 2022,
+      "title": "珈乐直播休眠与舆论风波",
+      "summary": "珈乐休眠公告引发围绕成员状态、运营沟通、劳动保障和粉丝关系的持续讨论。",
+      "keywords": [
+        "珈乐",
+        "直播休眠",
+        "舆论",
+        "四人时期"
+      ]
+    },
+    {
+      "id": "rebuild",
+      "year": 2022,
+      "title": "技术路线、公共采访与二周年高峰",
+      "summary": "企划通过 VR 歌会、品牌联动、嘉然央视网采访和二周年直播维持内容连续性。",
+      "keywords": [
+        "PICO",
+        "VR",
+        "央视网",
+        "二周年"
+      ]
+    },
+    {
+      "id": "tour",
+      "year": 2023,
+      "title": "线下回归、中文团名与城市巡演",
+      "summary": "中文团名“灵境少女”公开，城市巡演首站开启线下演唱会方向。",
+      "keywords": [
+        "灵境少女",
+        "三周年",
+        "城市巡演"
+      ]
+    },
+    {
+      "id": "acquisition",
+      "year": 2024,
+      "title": "运营资产变更与向晚停止活动",
+      "summary": "乐华收购相关虚拟艺人资产后，向晚停止活动，A-SOUL 进入三人现役时期。",
+      "keywords": [
+        "收购",
+        "向晚",
+        "三人时期"
+      ]
+    },
+    {
+      "id": "winter",
+      "year": 2024,
+      "title": "四周年与多地线下演唱会",
+      "summary": "《冬日奇迹》、EP 和三地新年演唱会完成三人时期的阶段性重新集结。",
+      "keywords": [
+        "四周年",
+        "冬日奇迹",
+        "新年演唱会"
+      ]
+    },
+    {
+      "id": "fifth",
+      "year": 2025,
+      "title": "主流舞台、个人专场与五周年",
+      "summary": "央视网络春晚、四地线下、三位现役成员个人专场和五周年直播构成新的演出主线。",
+      "keywords": [
+        "网络春晚",
+        "个人专场",
+        "锚定黎明"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "date": "2020-12-02",
+      "year": 2020,
+      "title": "Quiet",
+      "type": "团曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "首支团曲 / MV",
+      "note": "A-SOUL 首支公开团曲，确立早期音乐与视觉基调。"
+    },
+    {
+      "date": "2021-04-30",
+      "year": 2021,
+      "title": "超级敏感",
+      "type": "团曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "单曲",
+      "note": "早期代表性团体舞台之一。"
+    },
+    {
+      "date": "2021-11-09",
+      "year": 2021,
+      "title": "魂然天成",
+      "type": "联动曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "欧莱雅男士联动单曲",
+      "note": "品牌合作曲，扩展 A-SOUL 的商业联动音乐内容。"
+    },
+    {
+      "date": "2021-12-17",
+      "year": 2021,
+      "title": "传说的世界",
+      "type": "团曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "一周年团曲",
+      "note": "一周年阶段的重要原创曲。"
+    },
+    {
+      "date": "2022-01-30",
+      "year": 2022,
+      "title": "除夕",
+      "type": "合作曲",
+      "artists": [
+        "A-SOUL",
+        "泠鸢yousa"
+      ],
+      "release": "bilibili 2022 拜年纪相关单曲",
+      "note": "春节节点合作歌曲。"
+    },
+    {
+      "date": "2022-12-12",
+      "year": 2022,
+      "title": "Re-sonance",
+      "type": "个人曲",
+      "artists": [
+        "嘉然"
+      ],
+      "release": "二周年个人单曲",
+      "note": "二周年后发布的成员个人曲。"
+    },
+    {
+      "date": "2022-12-12",
+      "year": 2022,
+      "title": "D A D A",
+      "type": "个人曲",
+      "artists": [
+        "向晚"
+      ],
+      "release": "二周年个人单曲",
+      "note": "二周年后发布的成员个人曲。"
+    },
+    {
+      "date": "2022-12-12",
+      "year": 2022,
+      "title": "练习心事",
+      "type": "个人曲",
+      "artists": [
+        "乃琳"
+      ],
+      "release": "二周年个人单曲",
+      "note": "二周年后发布的成员个人曲。"
+    },
+    {
+      "date": "2023-07-14",
+      "year": 2023,
+      "title": "Awaken",
+      "type": "合作曲",
+      "artists": [
+        "A-SOUL",
+        "SING女团"
+      ],
+      "release": "合作单曲",
+      "note": "A-SOUL 与 SING 女团合作曲。"
+    },
+    {
+      "date": "2023-09-29",
+      "year": 2023,
+      "title": "We are A-SOUL",
+      "type": "团曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "中文团名公开阶段曲目",
+      "note": "与中文团名“灵境少女”公开阶段相关。"
+    },
+    {
+      "date": "2023-09-29",
+      "year": 2023,
+      "title": "Shine with me",
+      "type": "团曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "中文团名公开阶段曲目",
+      "note": "2023 年 9 月集中发布曲目之一。"
+    },
+    {
+      "date": "2023-09-29",
+      "year": 2023,
+      "title": "Live it up",
+      "type": "团曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "中文团名公开阶段曲目",
+      "note": "2023 年 9 月集中发布曲目之一。"
+    },
+    {
+      "date": "2023-09-29",
+      "year": 2023,
+      "title": "The future is now",
+      "type": "团曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "中文团名公开阶段曲目",
+      "note": "2023 年 9 月集中发布曲目之一。"
+    },
+    {
+      "date": "2023-09-29",
+      "year": 2023,
+      "title": "We are A-SOUL (2023 version)",
+      "type": "重制曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "2023 版本",
+      "note": "《We are A-SOUL》的 2023 版本。"
+    },
+    {
+      "date": "2023-12-10",
+      "year": 2023,
+      "title": "Enlightening",
+      "type": "团曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "三周年曲目",
+      "note": "三周年阶段发布曲目。"
+    },
+    {
+      "date": "2023-12-10",
+      "year": 2023,
+      "title": "翻转吧！世界",
+      "type": "团曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "三周年曲目",
+      "note": "三周年阶段发布曲目。"
+    },
+    {
+      "date": "2023-12-22",
+      "year": 2023,
+      "title": "Quiet (2023 version)",
+      "type": "重制曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "2023 版本",
+      "note": "早期团曲《Quiet》的 2023 版本。"
+    },
+    {
+      "date": "2023-12-22",
+      "year": 2023,
+      "title": "超级敏感 (2023 version)",
+      "type": "重制曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "2023 版本",
+      "note": "早期团曲《超级敏感》的 2023 版本。"
+    },
+    {
+      "date": "2023-12-22",
+      "year": 2023,
+      "title": "传说的世界 (2023 version)",
+      "type": "重制曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "2023 版本",
+      "note": "一周年团曲《传说的世界》的 2023 版本。"
+    },
+    {
+      "date": "2024-04-20",
+      "year": 2024,
+      "title": "晴空下的奇迹",
+      "type": "团曲",
+      "artists": [
+        "贝拉",
+        "嘉然",
+        "乃琳"
+      ],
+      "release": "三人时期曲目",
+      "note": "运营变更后三人现役时期的公开曲目。"
+    },
+    {
+      "date": "2024-04-20",
+      "year": 2024,
+      "title": "早安，你好",
+      "type": "团曲",
+      "artists": [
+        "贝拉",
+        "嘉然",
+        "乃琳"
+      ],
+      "release": "三人时期曲目",
+      "note": "运营变更后三人现役时期的公开曲目。"
+    },
+    {
+      "date": "2024-12-20",
+      "year": 2024,
+      "title": "Bloom",
+      "type": "EP曲目",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "四周年 EP《冬日奇迹 Miracle In Winter》",
+      "note": "四周年 EP 曲目之一。"
+    },
+    {
+      "date": "2024-12-20",
+      "year": 2024,
+      "title": "Snow Dancing",
+      "type": "EP曲目",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "四周年 EP《冬日奇迹 Miracle In Winter》",
+      "note": "四周年 EP 曲目之一。"
+    },
+    {
+      "date": "2024-12-20",
+      "year": 2024,
+      "title": "周末出逃计划",
+      "type": "EP曲目",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "四周年 EP《冬日奇迹 Miracle In Winter》",
+      "note": "四周年 EP 曲目之一。"
+    },
+    {
+      "date": "2025-04-01",
+      "year": 2025,
+      "title": "请快乐，HA HA HAPPY",
+      "type": "单曲",
+      "artists": [
+        "A-SOUL"
+      ],
+      "release": "2025 单曲",
+      "note": "2025 年公开发布曲目。"
+    },
+    {
+      "date": "2025-04-20",
+      "year": 2025,
+      "title": "与你，随风而起",
+      "type": "团曲",
+      "artists": [
+        "贝拉",
+        "嘉然",
+        "乃琳"
+      ],
+      "release": "三人时期曲目",
+      "note": "三人现役时期的公开曲目。"
+    },
+    {
+      "date": "2025-04-20",
+      "year": 2025,
+      "title": "Oh! Lovely!",
+      "type": "团曲",
+      "artists": [
+        "贝拉",
+        "嘉然",
+        "乃琳"
+      ],
+      "release": "三人时期曲目",
+      "note": "三人现役时期的公开曲目。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "A-SOUL_Official B站主页",
+      "url": "https://space.bilibili.com/703007996"
+    },
+    {
+      "label": "嘉然今天吃什么 B站主页",
+      "url": "https://space.bilibili.com/672328094"
+    },
+    {
+      "label": "贝拉kira B站主页",
+      "url": "https://space.bilibili.com/672353429"
+    },
+    {
+      "label": "乃琳Queen B站主页",
+      "url": "https://space.bilibili.com/672342685"
+    },
+    {
+      "label": "向晚大魔王 B站主页",
+      "url": "https://space.bilibili.com/672346917"
+    },
+    {
+      "label": "珈乐Carol B站主页",
+      "url": "https://space.bilibili.com/351609538"
+    },
+    {
+      "label": "心宜不是心仪 B站主页",
+      "url": "https://space.bilibili.com/3537115310721181"
+    },
+    {
+      "label": "思诺snow B站主页",
+      "url": "https://space.bilibili.com/3537115310721781"
+    },
+    {
+      "label": "凤凰网：枝江娱乐怪物新人思诺&心宜出道",
+      "url": "https://tech.ifeng.com/c/8TxGnmVMzHw"
+    },
+    {
+      "label": "萌娘百科 思诺条目",
+      "url": "https://zh.moegirl.org.cn/思诺"
+    },
+    {
+      "label": "萌娘百科 心宜条目",
+      "url": "https://zh.moegirl.org.cn/心宜"
+    },
+    {
+      "label": "B站 A-SOUL_Official 新年演唱会封面",
+      "url": "https://www.bilibili.com/video/BV1Q76EYyE9B"
+    },
+    {
+      "label": "B站五周年《锚定黎明》录像",
+      "url": "https://www.bilibili.com/video/BV1ciq6BrEz3"
+    },
+    {
+      "label": "B站嘉然《HAPPY WORLD》官方动态",
+      "url": "https://www.bilibili.com/opus/1100939025812815881"
+    },
+    {
+      "label": "B站乃琳《幻响浮城》官方动态",
+      "url": "https://www.bilibili.com/opus/1126892905436282900"
+    },
+    {
+      "label": "B站贝拉《时墟交错舞台》官方动态",
+      "url": "https://www.bilibili.com/opus/1108703695344762883"
+    },
+    {
+      "label": "一个魂维基时间线",
+      "url": "https://wiki.asoul.us.kg/"
+    },
+    {
+      "label": "维基百科 A-SOUL 条目",
+      "url": "https://zh.wikipedia.org/wiki/A-SOUL"
+    },
+    {
+      "label": "萌娘百科 A-SOUL 相关音乐整理",
+      "url": "https://zh.moegirl.org.cn/A-SOUL"
+    },
+    {
+      "label": "36氪一周年报道",
+      "url": "https://www.36kr.com/p/1535733508821256"
+    },
+    {
+      "label": "乐华收购报道",
+      "url": "https://www.guandian.cn/m/show/402140"
+    },
+    {
+      "label": "央视网 2025 网络春晚",
+      "url": "https://v.cctv.com/2025/01/22/VIDEJe27CRSHaanolYilmleg250122.shtml"
+    },
+    {
+      "label": "珈乐休眠公开报道",
+      "url": "https://finance.sina.com.cn/chanjing/gsnews/2022-05-13/doc-imcwipii9694029.shtml"
+    },
+    {
+      "label": "央视网嘉然采访",
+      "url": "https://big5.cctv.com/gate/big5/v.cctv.cn/2022/12/10/VIDEbISKT8Rr6E0tvVngahGT221210.shtml"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A-SOUL | 成员视频发布时间线</title>
+    <meta
+      name="description"
+      content="A-SOUL 五位成员 B站主页公开视频发布时间线，按成员和发布时间整理，可直接跳转到 B站视频。"
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <link rel="icon" href="assets/asoul-official-avatar.jpg" />
+    <link rel="stylesheet" href="styles.css?v=20260603-avatar" />
+  </head>
+  <body class="video-page">
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html#top" aria-label="返回 A-SOUL 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>A-SOUL</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html#about">企划</a>
+        <a href="index.html#members">成员</a>
+        <a href="index.html#zhijiang">枝江</a>
+        <a href="index.html#timeline">里程碑</a>
+        <a href="index.html#stories">经过</a>
+        <a href="search.html">搜索</a>
+        <a href="songs.html">歌曲</a>
+        <a class="is-active" href="videos.html">视频</a>
+      </nav>
+      <details class="official-menu">
+        <summary class="header-link">官方资料</summary>
+        <div class="official-dropdown" aria-label="官方资料与成员 B 站主页">
+
+          <a href="https://space.bilibili.com/703007996" target="_blank" rel="noreferrer">
+            <span>A-SOUL_Official</span>
+            <small>A-SOUL · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672328094" target="_blank" rel="noreferrer">
+            <span>嘉然今天吃什么</span>
+            <small>嘉然 Diana · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672353429" target="_blank" rel="noreferrer">
+            <span>贝拉kira</span>
+            <small>贝拉 Bella · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672342685" target="_blank" rel="noreferrer">
+            <span>乃琳Queen</span>
+            <small>乃琳 Eileen · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672346917" target="_blank" rel="noreferrer">
+            <span>向晚大魔王</span>
+            <small>向晚 Ava · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/351609538" target="_blank" rel="noreferrer">
+            <span>珈乐Carol</span>
+            <small>珈乐 Carol · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/3537115310721181" target="_blank" rel="noreferrer">
+            <span>心宜不是心仪</span>
+            <small>心宜 Fiona · 枝江娱乐二期</small>
+          </a>
+
+          <a href="https://space.bilibili.com/3537115310721781" target="_blank" rel="noreferrer">
+            <span>思诺snow</span>
+            <small>思诺 Gladys · 枝江娱乐二期</small>
+          </a>
+        </div>
+      </details>
+    </header>
+
+    <main id="top">
+      <section class="video-hero" aria-labelledby="video-title">
+        <div class="video-hero-copy">
+          <p class="eyebrow">Bilibili Video Timeline</p>
+          <h1 id="video-title">成员视频发布时间线</h1>
+          <p>
+            从五位成员的 B站主页公开投稿中整理最新视频，按发布时间倒序展示。每条记录都可以直接跳转到 B站视频页。
+          </p>
+        </div>
+        <div class="video-hero-panel">
+          <span data-video-status>正在读取视频资料</span>
+          <strong data-video-total>--</strong>
+          <p>条视频记录</p>
+        </div>
+      </section>
+
+      <section class="section video-library" id="video-timeline" aria-labelledby="video-library-title">
+        <div class="section-heading wide">
+          <p class="eyebrow">Timeline</p>
+          <h2 id="video-library-title">按成员跳转</h2>
+          <p>
+            下方按钮会跳到对应成员的视频时间线。页面数据来自本地视频资料索引，并带有 B站视频跳转链接。
+          </p>
+        </div>
+        <div class="video-controls">
+          <div class="member-jumps" data-video-jumps aria-label="成员跳转"></div>
+          <label>
+            <span>关键词</span>
+            <input data-video-search type="search" placeholder="搜索标题、成员或 BV 号" autocomplete="off" />
+          </label>
+        </div>
+        <div class="video-sections" data-video-sections aria-live="polite">
+          <p class="api-empty">正在载入成员视频发布时间线。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        视频时间线使用 B站公开空间投稿接口生成，并保留视频原始跳转链接；若接口短时受限，则显示最近一次缓存数据。
+      </p>
+      <p>
+        <a href="index.html">返回宣传首页</a>、<a href="backend-guide.html">后端链接教程</a>
+      </p>
+    </footer>
+
+    <script src="script.js?v=20260603-videos"></script>
+    <script src="videos.js?v=20260603-videos"></script>
+  </body>
+</html>

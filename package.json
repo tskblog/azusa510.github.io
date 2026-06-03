@@ -1,0 +1,10 @@
+{
+  "name": "asoul-promo-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A-SOUL promotional site with local Node.js backend.",
+  "scripts": {
+    "start": "node server.js",
+    "backend": "node server.js"
+  }
+}

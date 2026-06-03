@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A-SOUL | 后端链接教程</title>
+    <meta
+      name="description"
+      content="A-SOUL 宣传网站本地后端链接与 API 使用教程。"
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <link rel="icon" href="assets/asoul-official-avatar.jpg" />
+    <link rel="stylesheet" href="styles.css?v=20260603-backend" />
+  </head>
+  <body class="search-page">
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html#top" aria-label="返回 A-SOUL 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>A-SOUL</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html#about">企划</a>
+        <a href="index.html#members">成员</a>
+        <a href="index.html#zhijiang">枝江</a>
+        <a href="search.html">搜索</a>
+        <a href="songs.html">歌曲</a>
+        <a href="videos.html">视频</a>
+        <a class="is-active" href="backend-guide.html">后端</a>
+      </nav>
+      <details class="official-menu">
+        <summary class="header-link">官方资料</summary>
+        <div class="official-dropdown" aria-label="官方资料与成员 B 站主页">
+          <a href="https://space.bilibili.com/703007996" target="_blank" rel="noreferrer">
+            <span>A-SOUL_Official</span>
+            <small>A-SOUL · B站主页</small>
+          </a>
+          <a href="https://space.bilibili.com/672328094" target="_blank" rel="noreferrer">
+            <span>嘉然今天吃什么</span>
+            <small>嘉然 Diana · B站主页</small>
+          </a>
+          <a href="https://space.bilibili.com/672353429" target="_blank" rel="noreferrer">
+            <span>贝拉kira</span>
+            <small>贝拉 Bella · B站主页</small>
+          </a>
+          <a href="https://space.bilibili.com/672342685" target="_blank" rel="noreferrer">
+            <span>乃琳Queen</span>
+            <small>乃琳 Eileen · B站主页</small>
+          </a>
+          <a href="https://space.bilibili.com/672346917" target="_blank" rel="noreferrer">
+            <span>向晚大魔王</span>
+            <small>向晚 Ava · B站主页</small>
+          </a>
+          <a href="https://space.bilibili.com/351609538" target="_blank" rel="noreferrer">
+            <span>珈乐Carol</span>
+            <small>珈乐 Carol · B站主页</small>
+          </a>
+        </div>
+      </details>
+    </header>
+
+    <main id="top">
+      <section class="search-hero" aria-labelledby="guide-title">
+        <div class="search-hero-copy">
+          <p class="eyebrow">Backend Guide</p>
+          <h1 id="guide-title">后端链接教程</h1>
+          <p>
+            这个网站的前端页面和资料 API 都由本地 Node.js 服务提供。只要服务运行在 8787 端口，页面就能读取成员、枝江新人、歌曲、视频和搜索数据。
+          </p>
+        </div>
+        <div class="search-hero-panel">
+          <span>Base URL</span>
+          <strong>8787</strong>
+          <p>http://127.0.0.1:8787</p>
+        </div>
+      </section>
+
+      <section class="section guide-section" aria-labelledby="guide-run-title">
+        <div class="section-heading wide">
+          <p class="eyebrow">Start</p>
+          <h2 id="guide-run-title">启动和访问</h2>
+          <p>D 盘导出版默认位于 `D:\ASOUL_Promo_Site_20260603_054429`。在这个目录里运行后端，再访问页面或接口。</p>
+        </div>
+        <div class="guide-grid">
+          <article class="guide-card">
+            <h3>1. 一键启动</h3>
+            <pre><code>.\start-backend.ps1</code></pre>
+            <p>也可以直接双击 `start-backend.bat`。脚本会在当前导出目录启动 Node.js 后端，默认监听 `127.0.0.1:8787`。</p>
+          </article>
+          <article class="guide-card">
+            <h3>2. 手动启动</h3>
+            <pre><code>node server.js
+npm start</code></pre>
+            <p>如果要换端口，可以在 PowerShell 里先设置 `$env:PORT=8888`，再运行 `node server.js`。</p>
+          </article>
+          <article class="guide-card">
+            <h3>3. 打开页面</h3>
+            <pre><code>http://127.0.0.1:8787/index.html
+http://127.0.0.1:8787/search.html
+http://127.0.0.1:8787/videos.html</code></pre>
+            <p>前端页面会自动请求本地 API，不需要把接口地址手动填进页面。</p>
+          </article>
+          <article class="guide-card">
+            <h3>4. 停止后端</h3>
+            <pre><code>.\stop-backend.ps1</code></pre>
+            <p>如果后端是在当前窗口里启动的，也可以直接按 `Ctrl+C` 停止服务。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section guide-section" aria-labelledby="guide-api-title">
+        <div class="section-heading wide">
+          <p class="eyebrow">API</p>
+          <h2 id="guide-api-title">常用后端链接</h2>
+          <p>下面这些链接可以直接在浏览器打开，也可以在前端代码里用 `fetch()` 读取。</p>
+        </div>
+        <div class="endpoint-list">
+          <a href="/api/health"><span>/api/health</span><small>检查服务是否运行</small></a>
+          <a href="/api/members"><span>/api/members</span><small>经典五位成员资料</small></a>
+          <a href="/api/zhijiang"><span>/api/zhijiang</span><small>枝江娱乐二期新人资料</small></a>
+          <a href="/api/timeline"><span>/api/timeline</span><small>2020-2025 大事记</small></a>
+          <a href="/api/stories"><span>/api/stories</span><small>详细事件经过</small></a>
+          <a href="/api/songs"><span>/api/songs</span><small>歌曲时间线</small></a>
+          <a href="/api/search?q=嘉然"><span>/api/search?q=嘉然</span><small>资料搜索</small></a>
+          <a href="/api/bilibili/videos?member=all&limit=24"><span>/api/bilibili/videos</span><small>成员 B站视频时间线</small></a>
+        </div>
+      </section>
+
+      <section class="section guide-section" aria-labelledby="guide-code-title">
+        <div class="section-heading wide">
+          <p class="eyebrow">Example</p>
+          <h2 id="guide-code-title">前端连接示例</h2>
+          <p>在同一个本地服务下，直接使用相对路径最稳。</p>
+        </div>
+        <div class="guide-card">
+          <pre><code>async function loadMembers() {
+  const response = await fetch("/api/members");
+  if (!response.ok) throw new Error(`请求失败：${response.status}`);
+  const members = await response.json();
+  console.log(members.map((member) => member.name));
+}
+
+async function searchAva() {
+  const response = await fetch("/api/search?q=嘉然");
+  const payload = await response.json();
+  return payload.results;
+}</code></pre>
+          <p>如果页面不是从 `127.0.0.1:8787` 打开的，就要使用完整链接，例如 `http://127.0.0.1:8787/api/members`。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>后端链接教程用于本地运行和二次开发说明。</p>
+      <p>
+        <a href="index.html">返回宣传首页</a>、<a href="search.html">打开资料搜索</a>
+      </p>
+    </footer>
+
+    <script src="script.js?v=20260603-backend"></script>
+  </body>
+</html>

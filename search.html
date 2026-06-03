@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A-SOUL | 资料搜索</title>
+    <meta
+      name="description"
+      content="A-SOUL 宣传网站资料搜索页，可检索成员、时间线、详细事件、歌曲与资料来源。"
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <link rel="icon" href="assets/asoul-official-avatar.jpg" />
+    <link rel="stylesheet" href="styles.css?v=20260603-search" />
+  </head>
+  <body class="search-page">
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html#top" aria-label="返回 A-SOUL 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>A-SOUL</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html#about">企划</a>
+        <a href="index.html#members">成员</a>
+        <a href="index.html#zhijiang">枝江</a>
+        <a href="index.html#timeline">里程碑</a>
+        <a href="index.html#stories">经过</a>
+        <a class="is-active" href="search.html">搜索</a>
+        <a href="songs.html">歌曲</a>
+        <a href="videos.html">视频</a>
+      </nav>
+      <details class="official-menu">
+        <summary class="header-link">官方资料</summary>
+        <div class="official-dropdown" aria-label="官方资料与成员 B 站主页">
+
+          <a href="https://space.bilibili.com/703007996" target="_blank" rel="noreferrer">
+            <span>A-SOUL_Official</span>
+            <small>A-SOUL · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672328094" target="_blank" rel="noreferrer">
+            <span>嘉然今天吃什么</span>
+            <small>嘉然 Diana · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672353429" target="_blank" rel="noreferrer">
+            <span>贝拉kira</span>
+            <small>贝拉 Bella · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672342685" target="_blank" rel="noreferrer">
+            <span>乃琳Queen</span>
+            <small>乃琳 Eileen · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672346917" target="_blank" rel="noreferrer">
+            <span>向晚大魔王</span>
+            <small>向晚 Ava · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/351609538" target="_blank" rel="noreferrer">
+            <span>珈乐Carol</span>
+            <small>珈乐 Carol · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/3537115310721181" target="_blank" rel="noreferrer">
+            <span>心宜不是心仪</span>
+            <small>心宜 Fiona · 枝江娱乐二期</small>
+          </a>
+
+          <a href="https://space.bilibili.com/3537115310721781" target="_blank" rel="noreferrer">
+            <span>思诺snow</span>
+            <small>思诺 Gladys · 枝江娱乐二期</small>
+          </a>
+        </div>
+      </details>
+    </header>
+
+    <main id="top">
+      <section class="search-hero" aria-labelledby="search-title">
+        <div class="search-hero-copy">
+          <p class="eyebrow">Search Hub</p>
+          <h1 id="search-title">资料搜索</h1>
+          <p>
+            把成员介绍、枝江娱乐二期新人、发展历程、详细事件、歌曲时间线和资料来源单独集中在这里检索。首页保留宣传阅读体验，搜索功能独立成页。
+          </p>
+        </div>
+        <div class="search-hero-panel">
+          <span>资料索引独立成页</span>
+          <strong>Search</strong>
+          <p>输入关键词开始查找</p>
+        </div>
+      </section>
+
+      <section class="section search-section" aria-labelledby="search-panel-title">
+        <div class="section-heading wide">
+          <p class="eyebrow">Index</p>
+          <h2 id="search-panel-title">独立搜索板块</h2>
+          <p>
+            支持搜索成员、二期新人、年份、事件、歌曲、BV相关来源和外部资料链接。
+          </p>
+        </div>
+        <div class="api-shell search-shell" data-api-app>
+          <div class="api-topbar">
+            <div>
+              <span class="api-status is-loading" data-api-status>连接资料索引中</span>
+              <h3>A-SOUL Search</h3>
+            </div>
+          </div>
+          <div class="api-stats" data-api-stats aria-live="polite"></div>
+          <div class="api-controls" aria-label="资料搜索筛选">
+            <label>
+              <span>关键词</span>
+              <input data-api-search type="search" placeholder="搜索成员、二期新人、歌曲、年份、事件或来源" autocomplete="off" />
+            </label>
+            <label>
+              <span>分类</span>
+              <select data-api-filter>
+                <option value="all">全部资料</option>
+                <option value="member">成员</option>
+                <option value="zhijiang">枝江新人</option>
+                <option value="timeline">时间线</option>
+                <option value="story">事件经过</option>
+                <option value="song">歌曲</option>
+                <option value="source">资料来源</option>
+              </select>
+            </label>
+          </div>
+          <div class="api-results" data-api-results aria-live="polite">
+            <p class="api-empty">正在读取资料索引。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        搜索页读取本地资料索引，便于把宣传阅读和资料检索分开维护。
+      </p>
+      <p>
+        <a href="index.html">返回宣传首页</a>、<a href="songs.html">查看歌曲时间线</a>、<a href="videos.html">查看成员视频时间线</a>、<a href="backend-guide.html">后端链接教程</a>
+      </p>
+    </footer>
+
+    <script src="script.js?v=20260603-search"></script>
+  </body>
+</html>

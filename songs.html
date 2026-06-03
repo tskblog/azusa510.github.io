@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A-SOUL | 歌曲发布时间线</title>
+    <meta
+      name="description"
+      content="A-SOUL 官方公开歌曲、EP曲目、联动曲与成员曲发布时间线，按年份和日期整理。"
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <link rel="icon" href="assets/asoul-official-avatar.jpg" />
+    <link rel="stylesheet" href="styles.css?v=20260603-songs" />
+  </head>
+  <body class="song-page">
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html#top" aria-label="返回 A-SOUL 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>A-SOUL</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html#about">企划</a>
+        <a href="index.html#members">成员</a>
+        <a href="index.html#zhijiang">枝江</a>
+        <a href="index.html#timeline">里程碑</a>
+        <a href="index.html#stories">经过</a>
+        <a href="search.html">搜索</a>
+        <a class="is-active" href="songs.html">歌曲</a>
+        <a href="videos.html">视频</a>
+      </nav>
+      <details class="official-menu">
+        <summary class="header-link">官方资料</summary>
+        <div class="official-dropdown" aria-label="官方资料与成员 B 站主页">
+
+          <a href="https://space.bilibili.com/703007996" target="_blank" rel="noreferrer">
+            <span>A-SOUL_Official</span>
+            <small>A-SOUL · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672328094" target="_blank" rel="noreferrer">
+            <span>嘉然今天吃什么</span>
+            <small>嘉然 Diana · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672353429" target="_blank" rel="noreferrer">
+            <span>贝拉kira</span>
+            <small>贝拉 Bella · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672342685" target="_blank" rel="noreferrer">
+            <span>乃琳Queen</span>
+            <small>乃琳 Eileen · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/672346917" target="_blank" rel="noreferrer">
+            <span>向晚大魔王</span>
+            <small>向晚 Ava · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/351609538" target="_blank" rel="noreferrer">
+            <span>珈乐Carol</span>
+            <small>珈乐 Carol · B站主页</small>
+          </a>
+
+          <a href="https://space.bilibili.com/3537115310721181" target="_blank" rel="noreferrer">
+            <span>心宜不是心仪</span>
+            <small>心宜 Fiona · 枝江娱乐二期</small>
+          </a>
+
+          <a href="https://space.bilibili.com/3537115310721781" target="_blank" rel="noreferrer">
+            <span>思诺snow</span>
+            <small>思诺 Gladys · 枝江娱乐二期</small>
+          </a>
+        </div>
+      </details>
+    </header>
+
+    <main id="top">
+      <section class="song-hero" aria-labelledby="song-title">
+        <div class="song-hero-copy">
+          <p class="eyebrow">Music Timeline</p>
+          <h1 id="song-title">歌曲发布时间线</h1>
+          <p>
+            单独整理 A-SOUL 公开发布的团曲、成员曲、联动曲、重制曲与 EP 曲目。这里聚焦正式发布/公开资料可确认日期的歌曲，不包含所有直播翻唱与切片。
+          </p>
+        </div>
+        <div class="song-hero-panel">
+          <span data-song-status>正在读取歌曲资料</span>
+          <strong data-song-total>--</strong>
+          <p>首公开曲目</p>
+        </div>
+      </section>
+
+      <section class="section song-library" id="song-timeline" aria-labelledby="song-library-title">
+        <div class="section-heading wide">
+          <p class="eyebrow">Discography</p>
+          <h2 id="song-library-title">按年份展开</h2>
+          <p>
+            数据来自本地歌曲资料索引。可以按关键词搜索歌名、成员、年份或类型。
+          </p>
+        </div>
+        <div class="song-controls">
+          <label>
+            <span>关键词</span>
+            <input data-song-search type="search" placeholder="搜索歌名、成员、年份或类型" autocomplete="off" />
+          </label>
+          <label>
+            <span>类型</span>
+            <select data-song-type>
+              <option value="all">全部类型</option>
+            </select>
+          </label>
+        </div>
+        <div class="song-timeline" data-song-timeline aria-live="polite">
+          <p class="api-empty">正在载入歌曲时间线。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        歌曲时间线按公开资料整理，主要参考维基百科 A-SOUL 条目与萌娘百科相关音乐条目；若后续继续补歌，可直接维护本地资料文件。
+      </p>
+      <p>
+        <a href="index.html">返回宣传首页</a>、<a href="videos.html">查看成员视频时间线</a>、<a href="backend-guide.html">后端链接教程</a>
+      </p>
+    </footer>
+
+    <script src="script.js?v=20260603-songs"></script>
+    <script src="songs.js?v=20260603-songs"></script>
+  </body>
+</html>
